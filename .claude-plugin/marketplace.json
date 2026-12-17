@@ -1,0 +1,14 @@
+{
+  "name": "eventcap",
+  "owner": {
+    "name": "Seacen Zhao",
+    "url": "https://github.com/seacen"
+  },
+  "description": "One language on stage. Everyone's own language on screen. EventCap puts real-time captions on the big screen at town halls, conferences and kick-offs, in each language your audience reads. The speaker can talk in any of 60 languages, and captions come in 56 of them. Names, brands and in-house terms come out the way your glossary has them, all session long, in your event's colors, fonts and logo. It runs on one Mac or Windows PC at the venue. One person at the AV desk can run it, or hand it to an AI agent.",
+  "plugins": [
+    {
+      "name": "eventcap",
+      "source": "./"
+    }
+  ]
+}

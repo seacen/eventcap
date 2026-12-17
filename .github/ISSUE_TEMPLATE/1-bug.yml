@@ -1,0 +1,61 @@
+name: "Report a problem / 报问题"
+description: "EventCap won't install or open, captions stop or come out wrong, or something else doesn't work. / 装不上、打不开、字幕断了或出错，或别的地方不对。"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues here are public. Please don't attach recordings, paste transcripts, or include your API key, your event's name or anyone's name; the answers below are all we need. To tell us something privately, email mail@seacen.dev.
+
+        Issue 是公开的。请不要附录音、贴文字稿，也不要写 API Key、活动名称或任何人的名字，填下面几项就够了。不想公开的，请发邮件到 mail@seacen.dev。
+  - type: input
+    id: system
+    attributes:
+      label: "Operating system and version / 系统和版本"
+      description: |
+        Mac: Apple menu › About This Mac. Windows: press Windows key + R, type winver, and press Enter.
+
+        Mac：苹果菜单 › 关于本机。Windows：按 Windows 键 + R，输入 winver 后回车。
+      placeholder: "macOS 15.5 / Windows 11 24H2"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "EventCap version / EventCap 版本"
+      description: |
+        At the bottom of Settings in EventCap's window. Leave blank if EventCap won't open.
+
+        在 EventCap 窗口「设置」页的最下面。打不开就留空。
+      placeholder: "0.1.2"
+    validations:
+      required: false
+  - type: dropdown
+    id: install_method
+    attributes:
+      label: "How did you install EventCap? / 怎么装的"
+      options:
+        - "Mac: .dmg from GitHub or the website / Mac：从 GitHub 或官网下载的 dmg"
+        - "Windows: Microsoft Store / Windows：Microsoft Store"
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: "What happened / 发生了什么"
+      description: |
+        What you did, what you saw, and which caption languages were on. Paste any message you saw, word for word.
+
+        你做了什么、看到了什么、开了哪几种字幕语言。看到的提示请原样贴上。
+      placeholder: |
+        e.g. Twenty minutes in, the Japanese captions stopped and the window said the language was reconnecting.
+        例：开场二十分钟后，日语字幕停了，窗口里显示这种语言正在重新连接。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What you expected / 正常应该是什么样"
+    validations:
+      required: true

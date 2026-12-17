@@ -1,0 +1,25 @@
+{
+  "name": "eventcap",
+  "version": "0.1.3",
+  "displayName": "EventCap",
+  "description": "Ask your agent to build an event's glossary from the speakers' slides, put the live captions on the big screen, or export a session's transcript. Requires the EventCap app (eventcap.seacen.dev).",
+  "author": {
+    "name": "Seacen Zhao",
+    "email": "mail@seacen.dev",
+    "url": "https://github.com/seacen"
+  },
+  "homepage": "https://eventcap.seacen.dev",
+  "repository": "https://github.com/seacen/eventcap",
+  "documentationUrl": "https://eventcap.seacen.dev/docs/agents/",
+  "supportUrl": "https://eventcap.seacen.dev/docs/troubleshooting/",
+  "privacyPolicyUrl": "https://eventcap.seacen.dev/privacy/",
+  "termsOfServiceUrl": "https://eventcap.seacen.dev/terms/",
+  "keywords": [
+    "captions",
+    "live-translation",
+    "events",
+    "glossary",
+    "macos",
+    "windows"
+  ]
+}

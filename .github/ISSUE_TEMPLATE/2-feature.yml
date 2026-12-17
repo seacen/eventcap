@@ -1,0 +1,37 @@
+name: "Suggest a feature / 提建议"
+description: "Something EventCap doesn't do yet. / EventCap 还没有的功能。"
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search [the existing suggestions](https://github.com/seacen/eventcap/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+sort%3Areactions-%2B1-desc) first. If yours is already there, give it a 👍 instead; it shows us how many people want it. Issues here are public, so keep it general: no event or company names, and nothing a speaker said.
+
+        提之前先搜一下[已有的建议](https://github.com/seacen/eventcap/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+sort%3Areactions-%2B1-desc)。有一样的，点个 👍 就好，能让我们看到有多少人想要。Issue 是公开的，请不要写活动或公司的名字，也不要贴讲者的原话。
+  - type: textarea
+    id: situation
+    attributes:
+      label: "What are you trying to do? / 你想用 EventCap 做什么"
+      description: |
+        Describe the situation: what kind of event, what the audience needs, and where EventCap falls short.
+
+        讲讲场景：什么样的活动、台下需要什么、EventCap 哪里没做到。
+      placeholder: |
+        e.g. Our conference has three breakout rooms, each with its own speaker, and only one venue computer.
+        例：我们的大会有三个分会场，各有各的讲者，但会场只有一台电脑。
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "What would you like EventCap to do? / 希望 EventCap 怎么做"
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: "How do you handle it today? / 现在你是怎么做的"
+      description: "Optional. / 可以不填。"
+    validations:
+      required: false
